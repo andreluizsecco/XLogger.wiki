@@ -1,7 +1,7 @@
 ## Installing
 The core logging package is [XLogger](https://www.nuget.org/packages/XLogger/).
 
-To get started, you must install it along with an adapter:
+To get started, you must install it along with one of the available adapters:
 
 #### Nuget
 ```
