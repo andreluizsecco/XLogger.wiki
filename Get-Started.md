@@ -9,10 +9,10 @@ With XLogger, you can use only one adapter or create a hub composed of multiple 
 
 XLogger has some useful extensions:
 
-| Package | Description | Nuget |
-| ------- | ----------- | ----- |
-| [XLogger.Microsoft.Extensions.DependencyInjection](https://github.com/andreluizsecco/XLogger.Microsoft.Extensions.DependencyInjection) | Extensions for Microsoft.Extensions.DependencyInjection | [![NuGet](https://img.shields.io/nuget/v/XLogger.Microsoft.Extensions.DependencyInjection.svg?style=flat-square&label=nuget)](https://www.nuget.org/packages/XLogger.Microsoft.Extensions.DependencyInjection/)|
-| [XLogger.AspNetCore](https://github.com/andreluizsecco/XLogger.AspNetCore) | Extension for easy integration with ASP.NET Core | [![NuGet](https://img.shields.io/nuget/v/XLogger.AspNetCore.svg?style=flat-square&label=nuget)](https://www.nuget.org/packages/XLogger.AspNetCore/) |
+| Package | Nuget |
+| ------- | ----- |
+| [XLogger.Microsoft.Extensions.DependencyInjection](https://github.com/andreluizsecco/XLogger.Microsoft.Extensions.DependencyInjection) | [![NuGet](https://img.shields.io/nuget/v/XLogger.Microsoft.Extensions.DependencyInjection.svg?style=flat-square&label=nuget)](https://www.nuget.org/packages/XLogger.Microsoft.Extensions.DependencyInjection/)|
+| [XLogger.AspNetCore](https://github.com/andreluizsecco/XLogger.AspNetCore) | [![NuGet](https://img.shields.io/nuget/v/XLogger.AspNetCore.svg?style=flat-square&label=nuget)](https://www.nuget.org/packages/XLogger.AspNetCore/) |
 
 ## Adapters
 
