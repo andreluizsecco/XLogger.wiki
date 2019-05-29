@@ -16,7 +16,7 @@ dotnet add package XLogger.Adapters.Console
 ```
 
 
-**PS:** If you are using .NET Core / ASP.NET Core consider using the extensions mentioned above, they make it easier to use XLogger in conjunction with the native Logging API.
+**PS:** If you are using .NET Core / ASP.NET Core consider using the extensions mentioned [here](https://github.com/andreluizsecco/XLogger/wiki), they make it easier to use XLogger in conjunction with the native Logging API.
 
 ## How to Use
 
