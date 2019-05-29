@@ -20,6 +20,10 @@ dotnet add package XLogger.Adapters.Console
 
 ## How to Use
 
+In the examples in this section, you will see basic functionality. For more detailed and specific examples of each adapter, see the list below.
+
+...
+
 If you want to create a logger hub use the namespace
 
 ```csharp
