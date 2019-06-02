@@ -24,7 +24,7 @@ As mentioned earlier, extensibility is one of the main pillars of XLogger. We cu
 | [XLogger.Adapters.MongoDB](https://github.com/andreluizsecco/XLogger.Adapters.MongoDB) | Write and read logs in the MongoDB database | [![NuGet](https://img.shields.io/nuget/v/XLogger.Adapters.MongoDB.svg?style=flat-square&label=nuget)](https://www.nuget.org/packages/XLogger.Adapters.MongoDB/) |
 
 ## How to Use
-Check the our Wiki: [https://github.com/andreluizsecco/XLogger/wiki/get-started](https://github.com/andreluizsecco/XLogger/wiki/get-started)
+Check here: [https://github.com/andreluizsecco/XLogger/wiki/get-started](https://github.com/andreluizsecco/XLogger/wiki/get-started)
 
 ## Roadmap
 Check the next releases in our complete roadmap: [https://github.com/andreluizsecco/XLogger/wiki/roadmap](https://github.com/andreluizsecco/XLogger/wiki/roadmap)
