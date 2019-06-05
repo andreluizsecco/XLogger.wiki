@@ -16,7 +16,7 @@ dotnet add package XLogger.Adapters.Console
 ```
 
 
-**PS:** If you are using .NET Core / ASP.NET Core consider using the extensions mentioned [here](https://github.com/andreluizsecco/XLogger/wiki), they make it easier to use XLogger in conjunction with the native Logging API.
+<span style="color:red">**IMPORTANT:**</span> If you are using .NET Core / ASP.NET Core consider using the extensions mentioned [here](https://github.com/andreluizsecco/XLogger/wiki), they make it easier to use XLogger in conjunction with the native Logging API.
 
 ## How to Use
 
@@ -47,24 +47,21 @@ var logger = new ConsoleLogger();
 
 Use some of the methods available to write your log based on the following event levels:
 
-**```Trace```** - Verbose status, such as progress or success messages.
-
-**```Debug```** - Internal events that are most useful to debug an application.
-
-**```Information```** - Events that pass information messages.
-
-**```Warning```** - Events that provide forewarning of potential problems.
-
-**```Error```** - Events that indicate problems, but in a category that does not require immediate attention.
-
-**```Critical```** - Critical errors causing complete failure of the application.
+| Log Level | Description |
+| --------- | ----------- |
+| **Trace** | Logs that contain the most detailed messages. These messages may contain sensitive application data. These messages are disabled by default and should never be enabled in a production environment. |
+| **Debug** | Logs that are used for interactive investigation during development.  These logs should primarily contain information useful for debugging and have no long-term value. |
+| **Information** | Logs that track the general flow of the application. These logs should have long-term value. |
+| **Warning** | Logs that highlight an abnormal or unexpected event in the application flow, but do not otherwise cause the application execution to stop. |
+| **Error** | Logs that highlight when the current flow of execution is stopped due to a failure. These should indicate a failure in the current activity, not an application-wide failure. |
+| **Critical** | Logs that describe an unrecoverable application or system crash, or a catastrophic failure that requires immediate attention. |
 
 ```csharp
 //Trace level
 logger.Trace("Authorized login for user 'John'");
 
 //Debug level
-logger.Debug("Executing action 'HomeController.Index'");
+logger.Debug("Loaded hosting startup assembly TestApp");
 
 //Information level
 logger.Information("Hello World!");
