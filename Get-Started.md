@@ -20,7 +20,7 @@ dotnet add package XLogger.Adapters.Console
 
 ## How to Use
 
-In the examples in this section, you will see basic functionality. For more detailed and specific examples of each adapter, see the list below.
+In the examples in this section, you will see basic functionality. For more detailed examples, using the extensions and specific adapters, see the list below.
 
 ...
 
