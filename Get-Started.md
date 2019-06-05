@@ -22,7 +22,7 @@ dotnet add package XLogger.Adapters.Console
 
 In the examples in this section, you will see basic functionality. For more detailed examples, using the extensions and specific adapters, see the list below.
 
-* [Using XLogger with ASP.NET Core]()
+* [Using XLogger with ASP.NET Core](https://github.com/andreluizsecco/XLogger.AspNetCore/wiki/get-started)
 * [Configuring and using the Console Adapter]()
 * [Configuring and using the MongoDB Adapter]()
 
