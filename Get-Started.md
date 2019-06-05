@@ -22,7 +22,11 @@ dotnet add package XLogger.Adapters.Console
 
 In the examples in this section, you will see basic functionality. For more detailed examples, using the extensions and specific adapters, see the list below.
 
-...
+* [Using XLogger with ASP.NET Core]()
+* [Configuring and using the Console Adapter]()
+* [Configuring and using the MongoDB Adapter]()
+
+### Using with LoggerHub
 
 If you want to create a logger hub use the namespace ```XLogger```.
 
@@ -34,6 +38,17 @@ using XLogger;
 var logger = new LoggerHub()
     .AddConsole();
 ```
+**PS:** You can use more than one adapter connected to your hub, just install the adapter package and use the extension method to add it as shown in the following code.
+
+```csharp
+using XLogger;
+...
+var logger = new LoggerHub()
+    .AddConsole()
+    .AddMongoDB();
+```
+
+### Using with specific adapter
 
 If you want to directly use the Adapter Logger, use the namespace ```XLogger.Adapters.Console```.
 
@@ -44,6 +59,8 @@ using XLogger.Adapters.Console;
 ...
 var logger = new ConsoleLogger();
 ```
+
+### Writing logs
 
 Use some of the methods available to write your log based on the following event levels:
 
