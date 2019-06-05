@@ -94,3 +94,4 @@ logger.Error("Oops! An error has occurred", ex);
 var ex = new Exception("Critical exception!");
 logger.Critical("Critical error!", ex);
 ```
+Each of the above methods supports async operations.
